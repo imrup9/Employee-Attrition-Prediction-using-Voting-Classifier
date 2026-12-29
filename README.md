@@ -197,3 +197,4 @@ pip install numpy pandas matplotlib seaborn scikit-learn jupyter
 ---
 
 > **Responsible Use Notice:** Attrition predictions are intended solely to support **human-reviewed retention initiatives** (such as workload reviews, career coaching, or compensation benchmarking), never to automatically determine employment decisions. Employee data must be handled confidentially, and models should be audited for potential bias across demographic groups before any real-world use.
+Co-Authored-By: Claude Code <noreply@anthropic.com>
